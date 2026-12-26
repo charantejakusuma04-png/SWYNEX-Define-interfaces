@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,NORMAL,NORMAL,PASS,output/test-log.txt row SAMPLE-0001
+T02,Missing or empty input,INVALID,INVALID,PASS,output/test-log.txt row SYN-MISSING
+T03,Constraint violation: unknown sensor,INVALID,INVALID,PASS,output/test-log.txt row SYN-BADSENSOR
+T04,Value equal to threshold,NORMAL,NORMAL,PASS,output/test-log.txt row SYN-EQUAL
+T05,Value above threshold,ALERT,ALERT,PASS,output/test-log.txt row SAMPLE-0003
